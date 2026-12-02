@@ -1,1 +1,7 @@
-# devTekRun_Sentiers
+# Projet Sentiers
+
+# Notre équipe 
+
+DALLEAU Lucas
+EMIDI Noé
+BEGUE Mathilde
