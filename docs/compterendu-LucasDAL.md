@@ -8,15 +8,15 @@
 
 1. Ce que le client a dit (faits, pas d'interprétation): 
 
-Le client veut fidéliser et attirer les utilisateurs 
+-Le client veut fidéliser et attirer les utilisateurs 
 
 -Le client veut garder le logo
 
--Le site foit être en anglais et français 
+-Le site doit être en anglais et français 
 
 -Le client veut garder les inscriptions par téléphone pour ceux qui ont encore du mal avec le numérique
 
--But non-lucratif donc le client ne veut pas d'abonnement payant
+-But non lucratif donc le client ne veut pas d'abonnement payant
 
 
 2. Décisions prises:
@@ -29,7 +29,7 @@ Le client veut fidéliser et attirer les utilisateurs
 
 -pas d'abonnement payant 
 
--Rendre téléchargable une carte randonnée 
+-Rendre téléchargable une carte de randonnée 
 
 3. Questions restées ouvertes — qui répond, pour quand: 
 
@@ -37,7 +37,7 @@ Le client veut fidéliser et attirer les utilisateurs
 
 -Le budget est à déterminer
 
--Nom de l'application
+-Nom de l'application à déterminer 
 
 4. Prochaine étape et date
 
