@@ -1,26 +1,35 @@
 # PERSONA 
 
 Rohann, 26 ans
+
 Jeune infirmier, sportif et aime la découverte 
 
 **Situation:** 
 
 Célibataire, aime faire du trail et pratiquer en groupe
+
 Très sportif, déjà fait du trail
+
 Aisance avec le numérique 5/5
 
 **Ses besoins:** 
 
 -Veut découvrir des nouveaux sentiers et paysage
+
 -Cherche des randonnées adaptées à son niveau 
+
 -comparer les distances 
+
 -enregistrer ses performances
+
 -trouver des partenaires
 
 **Ses frustrations:**
 
 -Manque d'informations sur les sentiers à son niveau
+
 -Difficulté à trouver des partenaires
+
 -Difficulté à trouver des nouveaux sentiers 
 
 **Citation:**
