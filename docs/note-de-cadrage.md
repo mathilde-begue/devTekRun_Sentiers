@@ -1,0 +1,68 @@
+# NOTE DE CADRAGE
+
+**1. Contexte et commanditaire**
+
+Actuellement les informations pour trouver des sentiers et des partenaires sont trop dispersées. Cela créer une surcharge de question aux bénévoles et les inscriptions se font uniquement par téléphone. Le but est de centraliser ses informations et de faciliter les inscriptions aux sorties via une application web sur mobile.
+
+**2. Objectifs du projet (3 au plus, mesurables)**
+
+-Centraliser les informations des sentiers (niveau, temps, dureé, ...)
+
+-Faciliter les inscriptions aux sorties pour avoir une alternative au téléphone
+
+-Permettre aux bénévoles de publier les actualités 
+
+**3. Utilisateurs cibles (2 ou 3 personas : qui, besoin, frein)**
+
+**Cible:** Sportif
+
+-Rohann, 26 ans, sportif
+
+besoins: découvrir des nouveaux sentier
+
+frein: Les informations sont trop dispersées
+
+**Cible:** 
+
+-Persona Mathilde
+
+**Cible:** Senior
+
+-Persona Noé 
+
+**4. Périmètre : ce qui est inclus / ce qui est exclu**
+
+**Inclus:**
+
+-Catalogue des randonnées
+
+-Recherche et filtres
+
+-Fiche détaillée
+
+-Carte à télécharger 
+
+-Agenda des sorties
+
+-Formulaire d'incription aux sorties
+
+-Météo
+
+-Favoris
+
+**Exclu:**
+
+-But non lucratif donc pas d'abonnement payant 
+
+
+**5. Contraintes : délais, technique, accessibilité, RGPD, éco-conception**
+
+-Durée: 10 semaines
+
+-Budget: ********
+
+**6. Risques et parades**
+
+**7. Organisation de l'équipe et planning des jalons**
+
+**8. Estimation de charge (en jours) par lot**
