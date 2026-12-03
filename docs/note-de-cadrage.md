@@ -32,7 +32,11 @@ Frein: Les informations qu'il trouvent ne sont pas sûre, il a des cartes avec u
 
 **Cible:** Senior
 
--Persona Noé 
+-Daniella, 72 ans, sportif
+
+besoins: Trouver des sentier facile
+
+frein: Les informations sont trop dispersées et difficile à lire sur son téléphone
 
 **4. Périmètre : ce qui est inclus / ce qui est exclu**
 
