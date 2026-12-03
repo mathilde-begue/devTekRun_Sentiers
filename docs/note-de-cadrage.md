@@ -22,9 +22,13 @@ besoins: découvrir des nouveaux sentier
 
 frein: Les informations sont trop dispersées
 
-**Cible:** 
+**Cible:** Touriste
 
--Persona Mathilde
+-Pierre, 37 ans, père de famille
+
+Besoins: Connaître les sentiers les plus facile avec une courte durée, veut pouvoir se retrouver usr le sentier. 
+
+Frein: Les informations qu'il trouvent ne sont pas sûre, il a des cartes avec une mauvaise lisibilité. 
 
 **Cible:** Senior
 
