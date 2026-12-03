@@ -1,7 +1,7 @@
 # Projet Sentiers
 
-# Notre équipe 
+## Notre équipe 
 
-DALLEAU Lucas
-EMIDI Noé
-BEGUE Mathilde
+DALLEAU Lucas  
+EMIDI Noé  
+BEGUE Mathilde  
