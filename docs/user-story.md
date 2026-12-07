@@ -151,7 +151,7 @@ En tant que randonneurs, je souhaite créé une liste de sentier favories afin d
 
 Étant donné que je renseigne les sentiers qui sont mis en favorie , alors je peux acceder a une liste de sentier qui ne contient que ces derniers
 
-Cas limite : 
+Cas limite : Un utilisateur à mis tellement de favorie, qu'il doit faire de la recherche par tri afin de s'y retrouver
 
 Estimation :    3 points
 
