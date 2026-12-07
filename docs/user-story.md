@@ -80,9 +80,6 @@ Maquette liée :
 
 Assigné à : DALLEAU Lucas
 
-Assigné à : DALLEAU Lucas
-
-
 
 **LOT C ET CONTACT**
 
@@ -95,6 +92,7 @@ En tant que randonneurs, je souhaite avoir des informations sur la difficulté d
 
 Étant donné que je suis sur la liste des sentiers, alors je peux en choisir un et avoir ces informations.
 
+Cas limite : Il n'y a pas tous les sentiers de l'île.
 
 Estimation :    5 points
 
@@ -113,6 +111,7 @@ En tant que bénévole, je souhaite ajouter des photos des randonnées de groupe
 
 Étant donné que Je suis dans galerie, alors je peux y télécharger mes photos.
 
+Cas erreur :  Les photos sont trop lourde.
 
 Estimation :    6
 
@@ -130,6 +129,7 @@ En tant que randonneur, je souhaite voir le trajet pour pouvoir suivre le bon ch
 
 Étant donné que je suis sur la page du sentier qui m'intéresse, alors une carte s'affiche en bas de la page avec la certe de celle-ci.
 
+Cas limite : La personne n'a pas accès à une connexion internet.
 
 Estimation :   7
 
@@ -148,6 +148,7 @@ En tant que randonneur, je souhaite connaître la météo du jour dan sla ville 
 
 Étant donné que je suis sur la page du sentier, alors j'ai accès à la météo de sa ville.
 
+Cas erreur : L'API n'est pas bien mis à jours.
 
 Estimation :    6
 
@@ -164,8 +165,7 @@ En tant que bénévole, je souhaite que les randonneurs puissent nous appeler po
 
 **Critères d'acceptation**
 
-Étant donné que je suis la page de contact, alors je peux envoyer un message à l'association via le site ou retrouver leur numéro de téléphone.
-
+Étant donné que je suis sur la page de contact, alors je peux envoyer un message à l'association via le site ou retrouver leur numéro de téléphone.
 
 Estimation :    2
 
