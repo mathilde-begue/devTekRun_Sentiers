@@ -1,34 +1,24 @@
-# User story
+# User story et ticket
 
--En tant que randonneurs je veux connaître les niveaux de difficulté ainsi que la durée de chaque rando pour voir ce qui est en ma capacité.
-
--En tant que bénévole, je veux pouvoir télécharger les photos des randonnées de groupe qui ont déjà eût lieu récemment afin de pouvoir donner envie à de nouvelles personnes de nous rejoindre.
-
--Je suis randonneurs et j'ai beosin de voir mon trajet pendant mes balades, même hors connexion.
-
--Etant randonners, je trouve agréable de pouvoir voir les prévisions météorologique pour savoir si le sentiers est praticable et bien m'équiper.
-
--Je suis la directrice de l'association, je veux que les personnes intéréssés puissent nous contacter. Je dois avoir un suivi des échanges avec les adhérents. 
-
-
-
-**LOT A ET SORTIE ET INSCRIPTION**
 
 **Titre :** Trouver un sentier
 
-En tant que randonneur, je souhaite accéder aux sentier afin de choisir un sentier  rapidement.
+En tant que randonneur, je souhaite accéder aux sentier afin de choisir un sentier rapidement.
 
 **Critères d'acceptation**
 
 Étant donné que je suis sur la page d'acceuil , quand je clique sur l'onglet "sentiers"en haut du site, alors je peux vois tout les sentiers et les filtres pour choisir un sentier à proximité.
 
-Estimation : 5 points      
+Cas erreur : superposition des éléments qui empêche de naviguer convenablement sur le site.
+
+Estimation : 5 points     
 
 Priorité : Must 
 
-Maquette liée :                             
+Maquette liée :   
 
 Assigné à : DALLEAU Lucas 
+
 
 
 
@@ -40,15 +30,15 @@ En tant que bénévoles, je souhaite publier des actualités afin d'informer les
 
 Étant donné que je suis sur la page d'acceuil , quand je clique sur "ajouter une publication", alors j'ai la possibilité de publier.
 
+Cas erreur : superposition des éléments qui empêche de naviguer convenablement sur le site.
 
-Estimation : 5 points     
+Estimation : 5 points      
 
 Priorité : Must
 
-Maquette liée :      
+Maquette liée :                              
 
 Assigné à : DALLEAU Lucas
-
 
 
 
@@ -58,17 +48,17 @@ En tant que randonneur, je souhaite contacter les bénévoles afin d'adhérer à
 
 **Critères d'acceptation**
 
-Étant donné que je suis sur la page d'acceuil , quand je descends tout en bas, alors j'ai la possibilité de contacter quelqu'un du site.
+Étant donné que je suis sur la page d'acceuil , quand je descends tout en bas, alors j'ai la possibilité de contacter quelqu'un du site dans la rubrique contact.
 
+Cas erreur: la rubrique ne mène rien.
 
 Estimation : 2 points      
 
 Priorité : Should 
 
-Maquette liée :    
+Maquette liée :            
 
 Assigné à : DALLEAU Lucas
-
 
 
 
@@ -80,11 +70,13 @@ En tant que randonneur, je souhaite m'inscrire à une sortie afin de faire une r
 
 Étant donné que je suis sur la page d'acceuil , quand je suis en haut du site, alors j'ai la possibilité de m'inscrire à une sortie en allant dans la rubrique "Inscription".
 
+Cas erreur : superposition des éléments qui empêche de naviguer convenablement sur le site.
 
-Estimation : 5 points      
+Estimation : 5 points     
 
 Priorité : Must 
 
-Maquette liée :                             
+Maquette liée :                              
 
 Assigné à : DALLEAU Lucas
+
