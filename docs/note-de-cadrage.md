@@ -73,4 +73,10 @@ frein: Les informations sont trop dispersées et difficile à lire sur son tél�
 
 **7. Organisation de l'équipe et planning des jalons**
 
+| **Membres**   | **Rôle**          | **Tâches**                      |   
+| :------------ |:-----------------:| -------------------------------:|
+| EMIDI Noé     | Référent qualité  |  Lot B et Favoris               |  
+| DALLEAU Lucas | Référent livraison| Lot A et sorties et inscription |  
+| BEGUE Mathilde|  Scrum Master     | Lot C et contact                |  
+
 **8. Estimation de charge (en jours) par lot**
