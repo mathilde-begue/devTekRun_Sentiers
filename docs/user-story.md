@@ -88,3 +88,96 @@ Priorité : Must
 Maquette liée :                             
 
 Assigné à : DALLEAU Lucas
+
+
+
+**LOT C ET CONTACT**
+
+
+**Titre :** Avoir des informations sur un sentier.
+
+En tant que randonneurs, je souhaite avoir des informations sur la difficulté des sentiers ainsi que sa durée.
+
+**Critères d'acceptation**
+
+Étant donné que je suis sur la liste des sentiers, alors je peux en choisir un et avoir ces informations.
+
+
+Estimation :    5 points
+
+Priorité : must
+
+Maquette liée :                             
+
+Assigné à : BEGUE Mathilde
+
+
+**Titre :** Ajouter des photos
+
+En tant que bénévole, je souhaite ajouter des photos des randonnées de groupe passés pour attirer de nouvelles personnes.
+
+**Critères d'acceptation**
+
+Étant donné que Je suis dans galerie, alors je peux y télécharger mes photos.
+
+
+Estimation :    6
+
+Priorité : should
+
+Maquette liée :                             
+
+Assigné à : BEGUE Mathilde
+
+**Titre :** Voir le trajet
+
+En tant que randonneur, je souhaite voir le trajet pour pouvoir suivre le bon chemin.
+
+**Critères d'acceptation**
+
+Étant donné que je suis sur la page du sentier qui m'intéresse, alors une carte s'affiche en bas de la page avec la certe de celle-ci.
+
+
+Estimation :   7
+
+Priorité : should
+
+Maquette liée :                             
+
+Assigné à : BEGUE Mathilde
+
+
+**Titre :** Voir la météo.
+
+En tant que randonneur, je souhaite connaître la météo du jour dan sla ville où se trouve le sentier.
+
+**Critères d'acceptation**
+
+Étant donné que je suis sur la page du sentier, alors j'ai accès à la météo de sa ville.
+
+
+Estimation :    6
+
+Priorité : should
+
+Maquette liée :                             
+
+Assigné à : BEGUE Mathilde
+
+
+**Titre :** Contacter l'association
+
+En tant que bénévole, je souhaite que les randonneurs puissent nous appeler pour toute demandes de renseignement.
+
+**Critères d'acceptation**
+
+Étant donné que je suis la page de contact, alors je peux envoyer un message à l'association via le site ou retrouver leur numéro de téléphone.
+
+
+Estimation :    2
+
+Priorité : must
+
+Maquette liée :                             
+
+Assigné à : BEGUE Mathilde
