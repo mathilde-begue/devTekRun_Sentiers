@@ -6,7 +6,7 @@ Actuellement les informations pour trouver des sentiers et des partenaires sont 
 
 **2. Objectifs du projet (3 au plus, mesurables)**
 
--Centraliser les informations des sentiers (niveau, temps, dureé, ...)
+-Centraliser les informations des sentiers (niveau, temps, durée, ...)
 
 -Faciliter les inscriptions aux sorties pour avoir une alternative au téléphone
 
@@ -18,15 +18,15 @@ Actuellement les informations pour trouver des sentiers et des partenaires sont 
 
 -Rohann, 26 ans, sportif
 
-besoins: découvrir des nouveaux sentier
+Besoins: découvrir des nouveaux sentier
 
-frein: Les informations sont trop dispersées
+Frein: Les informations sont trop dispersées
 
 **Cible:** Touriste
 
 -Pierre, 37 ans, père de famille
 
-Besoins: Connaître les sentiers les plus facile avec une courte durée, veut pouvoir se retrouver usr le sentier. 
+Besoins: Connaître les sentiers les plus facile avec une courte durée, veut pouvoir se retrouver sur le sentier. 
 
 Frein: Les informations qu'il trouvent ne sont pas sûre, il a des cartes avec une mauvaise lisibilité. 
 
@@ -34,9 +34,9 @@ Frein: Les informations qu'il trouvent ne sont pas sûre, il a des cartes avec u
 
 -Daniella, 72 ans, sportif
 
-besoins: Trouver des sentier facile
+Besoins: Trouver des sentier facile
 
-frein: Les informations sont trop dispersées et difficile à lire sur son téléphone
+Frein: Les informations sont trop dispersées et difficile à lire sur son téléphone
 
 **4. Périmètre : ce qui est inclus / ce qui est exclu**
 
@@ -52,11 +52,13 @@ frein: Les informations sont trop dispersées et difficile à lire sur son tél�
 
 -Agenda des sorties
 
--Formulaire d'incription aux sorties
+-Formulaire d'inscription aux sorties
 
 -Météo
 
 -Favoris
+
+-Contact
 
 **Exclu:**
 
