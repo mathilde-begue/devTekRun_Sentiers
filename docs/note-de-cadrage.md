@@ -99,6 +99,7 @@ Délais: 10 semaines
 **8. Estimation de charge (en jours) par lot**
 
 | **Réf** | **Type** |              **User story**                | **Priorité (MoSCow)** | **Estimation** |
+|:-------:|:--------:|:-------------------------------------------|:---------------------:|:---------------|
 |   B1    |  Feature |   Avoir une liste des sentier              |         MUST          |       2        |
 |   B2    |  Feature |   Trier les sentiers selon des filtres     |         MUST          |       5        |
 |   B3    |  Feature |   Faire une recherche d'un sentier         |         MUST          |       2        |
