@@ -81,6 +81,86 @@ Maquette liée :
 Assigné à : DALLEAU Lucas
 
 
+**LOT B ET FAVORIE**
+
+
+**Titre :** Avoir une liste des sentier.
+
+En tant que randonneurs, je souhaite avoir une liste des sentiers possible afin de me renseigner sur chacun d'entre eux
+
+**Critères d'acceptation**
+
+Étant donné que je suis sur un site de randonnée, alors je peux acceder au informations sur les différents sentiers.
+
+Cas limite : Il n'y a pas tous les sentiers de l'île.
+
+Cas erreur : Les informations sont modifiable par tous
+
+Estimation :   2 points
+
+Priorité : must
+
+Maquette liée :                             
+
+Assigné à : EMIDI Noé
+
+**Titre :** Faire une recherche d'un sentier.
+
+En tant que randonneurs, je souhaite avoir des information sur un sentier précis afin de me renseigner sur celui-ci
+
+**Critères d'acceptation**
+
+Étant donné que je connais le nom d'un sentier, alors je peux acceder au informations sur celui-ci.
+
+Cas limite : Un sentier qui porte plusieurs nom, ou alors un nom incomplet
+
+Cas erreur : Le sentier ne fait pas partie de notre liste
+
+Estimation :    3 points
+
+Priorité : must
+
+Maquette liée :                             
+
+Assigné à : EMIDI Noé
+
+
+**Titre :** Trier les sentiers selon des filtres.
+
+En tant que randonneurs, je souhaite savoir quels sentiers correspondent a mes critère précis afin d'en choisir un parmis eux
+
+**Critères d'acceptation**
+
+Étant donné que je renseigne mes critères sur le type de sentier que je souhaite pratiqué , alors je peux acceder a une liste de sentier qui y correspond
+
+Cas limite : des critères qui sont incompatible avec la liste de sentier diponible (difficulté : facile et durée : plus de 8 heures)
+
+Estimation :    5 points
+
+Priorité : must
+
+Maquette liée :                             
+
+Assigné à : EMIDI Noé
+
+**Titre :** Assigner des sentiers favories.
+
+En tant que randonneurs, je souhaite créé une liste de sentier favories afin d'acceder plus facilement au information les concernant sans passer par la recherche
+
+**Critères d'acceptation**
+
+Étant donné que je renseigne les sentiers qui sont mis en favorie , alors je peux acceder a une liste de sentier qui ne contient que ces derniers
+
+Cas limite : 
+
+Estimation :    3 points
+
+Priorité : must
+
+Maquette liée :                             
+
+Assigné à : EMIDI Noé
+
 **LOT C ET CONTACT**
 
 
