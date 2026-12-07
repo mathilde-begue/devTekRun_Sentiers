@@ -64,10 +64,9 @@ Frein: Les informations sont trop dispersées et difficile à lire sur son tél�
 
 -But non lucratif donc pas d'abonnement payant 
 
-
 **5. Contraintes : délais, technique, accessibilité, RGPD, éco-conception**
 
--Durée: 10 semaines
+Délais: 10 semaines
 
 -Budget: ********
 
@@ -81,4 +80,35 @@ Frein: Les informations sont trop dispersées et difficile à lire sur son tél�
 | DALLEAU Lucas | Référent livraison| Lot A et sorties et inscription |  
 | BEGUE Mathilde|  Scrum Master     | Lot C et contact                |  
 
+-J1 Cadrage: 1 semaine
+
+-J2 Revue de design: 1 semaine
+
+-J3 Site statique v0.1: 1,5 semaine
+
+-J4 Mise en ligne: 1 semaine
+
+-J5 v0.2 interactive: 2 semaines
+
+-J6 v0.3 données: 1 semaine
+
+-J7 v0.4 application: 1 semaine
+
+-J8 Recette v1.0: 1,5 semaine
+
 **8. Estimation de charge (en jours) par lot**
+
+| **Réf** | **Type** |              **User story**                | **Priorité (MoSCow)** | **Estimation** |
+|   B1    |  Feature |   Avoir une liste des sentier              |         MUST          |       2        |
+|   B2    |  Feature |   Trier les sentiers selon des filtres     |         MUST          |       5        |
+|   B3    |  Feature |   Faire une recherche d'un sentier         |         MUST          |       2        |
+|   B4    |  Feature |   Avoir des informations sur un sentier    |         MUST          |       5        |
+|   B8    |  Feature |   S'inscrire à une sortie                  |         MUST          |       7        |
+|   B10   |  Feature |   Publier des actualités                   |         MUST          |       5        |
+|   B11   |  Feature |   Contacter l'association                  |         MUST          |       2        |
+|   B5    |  Feature |   Voir le trajet                           |         SHOULD        |       7        |
+|   B6    |  Feature |   Voir la météo                            |         SHOULD        |       6        |
+|   B7    |  Feature |   Avoir des informations sur un sentier    |         SHOULD        |       5        |
+|   B9    |  Feature |   Assigner des sentiers favories           |         COULD         |       3        |
+
+
