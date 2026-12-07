@@ -43,3 +43,16 @@ Opportunités Donner la possibilité de télécharger les cartes pour avoir un a
 | **Poids de la page d'accueil (outils de développement, onglet Réseau)** | 5.6 MB | 11.4 MB | 4.8 MB |
 | **Ce qu'on veut reprendre** | Infos, filtres | Pas besoin d’afficher la carte pour une recherche | Téléchargement de tracé |
 | **Ce qu'on veut éviter** | La taille de la page, les options premium, la superposition de la carte et des filtres | Grande quantité d’images superflues | Les options de recherche restreintes |
+
+# 4. Synthèse
+
+Dans le cadre de ce projet, nous avons pu relever certains points importants qui vont guider ce projet, qui sont les besoins les plus importants des utilisateurs types, les différentes méthodes que les sites actuels utilisent pour y répondre ou pas ainsi que les erreurs que ces derniers ont réalisées.
+
+- Le besoin de pouvoir trouver des groupes de randonnée. Ce point n'a pas été mis en oeuvre sur les sites utilisés dans le comparatif et sera donc une priorité particulière.
+
+- Le besoin de pouvoir connaître la difficulté d'une randonnée à l'avance. Les différents sites ont tous donné une estimation de la difficulté en plus d'une grande quantité d'informations globales, allant même jusqu'à lister chaque étape de la randonnée par écrit avec plus ou moins de détail. Cependant, cette vague d'information, couplée à une mise en forme rudimentaire, peut-être trop pour certains utilisateurs
+
+- Le besoin d'avoir des informations claires et abordables. Bien que les informations trouvées sur chaque site soient les mêmes, il y a cependant une différence claire sur leur présentation. Sur certains, un tracé simplifié est affiché sur une carte fixe pour chaque sentier, d'autres nécessitent l'utilisation d'une carte interactive qui a parfois des soucis à s'afficher correctement sur mobile. Ici, la présentation des informations de reunion.fr est une base particulièrement appropriée.
+
+- Le besoin de pouvoir faire une recherche selon des caractères bien précis. Chaque site aborde le sujet de manière différente malgré des paramètres similaires, randopiton.re permet à partir de ces recherches de trouver en fonction d'un nom ou de trier en fonction d'un seul et unique paramètre à la fois. Tandis que Visiorando permet de choisir ces filtres avant d'aller vérifier la zone géographique sur une carte. Et enfin, reunion.fr permet de choisir directement les communes pendant le filtrage, avec un affichage du nombre de sentiers correspondant au critère dans chaque commune.
+
