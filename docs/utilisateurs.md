@@ -46,7 +46,7 @@ Opportunités Donner la possibilité de télécharger les cartes pour avoir un a
 
 # 4. Synthèse
 
-Dans le cadre de ce projet, nous avons pu relever certains points importants qui vont guider ce projet, qui sont les besoins les plus importants des utilisateurs types, les différentes méthodes que les sites actuels utilisent pour y répondre ou pas ainsi que les erreurs que ces derniers ont réalisées.
+Dans le cadre de ce projet, nous avons pu relever certains points importants qui vont guider notre réalisation de ce dernier, quels sont les besoins les plus importants des utilisateurs types, les différentes méthodes que les sites actuels utilisent pour y répondre ou pas ainsi que les erreurs que ces derniers ont réalisées.
 
 - Le besoin de pouvoir trouver des groupes de randonnée. Ce point n'a pas été mis en oeuvre sur les sites utilisés dans le comparatif et sera donc une priorité particulière.
 
