@@ -2,7 +2,18 @@
 
 **1. Contexte et commanditaire**
 
-Actuellement les informations pour trouver des sentiers et des partenaires sont trop dispersées. Cela créer une surcharge de question aux bénévoles et les inscriptions se font uniquement par téléphone. Le but est de centraliser ses informations et de faciliter les inscriptions aux sorties via une application web sur mobile.
+Actuellement les informations pour trouver des sentiers adaptés et des partenaires sont trop dispersées. Cela créer une surcharge de question aux bénévoles et les inscriptions se font uniquement par téléphone. Le but est de centraliser ses informations et de faciliter les inscriptions aux sorties via une application web sur mobile.
+
+Dans le cadre de ce projet, nous avons étudié les différentes méthodes que les sites actuels utilisent pour répondre ou pas à ces attentes, ainsi que les erreurs qu'ils ont réalisées.
+
+- Le besoin de pouvoir trouver des groupes de randonnée. Ce point n'a pas été mis en oeuvre sur les sites utilisés dans le comparatif et sera donc une priorité particulière.
+
+- Le besoin de pouvoir connaître la difficulté d'une randonnée à l'avance. Les différents sites ont tous donné une estimation de la difficulté en plus d'une grande quantité d'informations globales, allant même jusqu'à lister chaque étape de la randonnée par écrit avec plus ou moins de détail. Cependant, cette vague d'information, couplée à une mise en forme rudimentaire, peut-être trop pour certains utilisateurs
+
+- Le besoin d'avoir des informations claires et abordables. Bien que les informations trouvées sur chaque site soient les mêmes, il y a cependant une différence claire sur leur présentation. Sur certains, un tracé simplifié est affiché sur une carte fixe pour chaque sentier, d'autres nécessitent l'utilisation d'une carte interactive qui a parfois des soucis à s'afficher correctement sur mobile. Ici, la présentation des informations de reunion.fr est une base particulièrement appropriée.
+
+- Le besoin de pouvoir faire une recherche selon des caractères bien précis. Chaque site aborde le sujet de manière différente malgré des paramètres similaires, randopiton.re permet à partir de ces recherches de trouver en fonction d'un nom ou de trier en fonction d'un seul et unique paramètre à la fois. Tandis que Visiorando permet de choisir ces filtres avant d'aller vérifier la zone géographique sur une carte. Et enfin, reunion.fr permet de choisir directement les communes pendant le filtrage, avec un affichage du nombre de sentiers correspondant au critère dans chaque commune.
+
 
 **2. Objectifs du projet (3 au plus, mesurables)**
 
