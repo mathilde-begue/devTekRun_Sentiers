@@ -6,7 +6,7 @@ Actuellement les informations pour trouver des sentiers adaptés et des partenai
 
 Dans le cadre de ce projet, nous avons étudié les différentes méthodes que les sites actuels utilisent pour répondre ou pas à ces attentes, ainsi que les erreurs qu'ils ont réalisées.
 
-- Le besoin de pouvoir trouver des groupes de randonnée. Ce point n'a pas été mis en oeuvre sur les sites utilisés dans le comparatif et sera donc une priorité particulière.
+- Le besoin de pouvoir trouver des groupes de randonnée. Ce point n'a pas été mis en œuvre sur les sites utilisés dans le comparatif et sera donc une priorité particulière.
 
 - Le besoin de pouvoir connaître la difficulté d'une randonnée à l'avance. Les différents sites ont tous donné une estimation de la difficulté en plus d'une grande quantité d'informations globales, allant même jusqu'à lister chaque étape de la randonnée par écrit avec plus ou moins de détail. Cependant, cette vague d'information, couplée à une mise en forme rudimentaire, peut-être trop pour certains utilisateurs
 
@@ -29,7 +29,7 @@ Dans le cadre de ce projet, nous avons étudié les différentes méthodes que l
 
 - Rohann, 26 ans, sportif
 
-Besoins: découvrir des nouveaux sentier
+Besoins: découvrir des nouveaux sentiers
 
 Frein: Les informations sont trop dispersées
 
@@ -45,7 +45,7 @@ Frein: Les informations qu'il trouvent ne sont pas sûre, il a des cartes avec u
 
 - Daniella, 72 ans, retraitée
 
-Besoins: Trouver des sentier facile
+Besoins: Trouver des sentiers faciles
 
 Frein: Les informations sont trop dispersées et difficile à lire sur son téléphone
 
@@ -138,6 +138,6 @@ Délais: 10 semaines
 |   B5    |  Feature |   Voir le trajet                           |         SHOULD        |       7        |
 |   B6    |  Feature |   Voir la météo                            |         SHOULD        |       6        |
 |   B7    |  Feature |   Avoir des informations sur un sentier    |         SHOULD        |       5        |
-|   B9    |  Feature |   Assigner des sentiers favories           |         COULD         |       3        |
+|   B9    |  Feature |   Assigner des sentiers favoris            |         COULD         |       3        |
 
 
