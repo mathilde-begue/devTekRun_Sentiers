@@ -17,17 +17,17 @@ Dans le cadre de ce projet, nous avons étudié les différentes méthodes que l
 
 **2. Objectifs du projet (3 au plus, mesurables)**
 
--Centraliser les informations des sentiers (niveau, temps, durée, ...)
+- Centraliser les informations des sentiers (niveau, temps, durée, ...)
 
--Faciliter les inscriptions aux sorties pour avoir une alternative au téléphone
+- Faciliter les inscriptions aux sorties pour avoir une alternative au téléphone
 
--Permettre aux bénévoles de publier les actualités 
+- Permettre aux bénévoles de publier les actualités 
 
 **3. Utilisateurs cibles (2 ou 3 personas : qui, besoin, frein)**
 
 **Cible:** Sportif
 
--Rohann, 26 ans, sportif
+- Rohann, 26 ans, sportif
 
 Besoins: découvrir des nouveaux sentier
 
@@ -35,7 +35,7 @@ Frein: Les informations sont trop dispersées
 
 **Cible:** Touriste
 
--Pierre, 37 ans, père de famille
+- Pierre, 37 ans, père de famille
 
 Besoins: Connaître les sentiers les plus facile avec une courte durée, veut pouvoir se retrouver sur le sentier. 
 
@@ -43,7 +43,7 @@ Frein: Les informations qu'il trouvent ne sont pas sûre, il a des cartes avec u
 
 **Cible:** Senior
 
--Daniella, 72 ans, sportif
+- Daniella, 72 ans, retraitée
 
 Besoins: Trouver des sentier facile
 
@@ -53,27 +53,27 @@ Frein: Les informations sont trop dispersées et difficile à lire sur son tél�
 
 **Inclus:**
 
--Catalogue des randonnées
+- Catalogue des randonnées
 
--Recherche et filtres
+- Recherche et filtres
 
--Fiche détaillée
+- Fiche détaillée
 
--Carte à télécharger 
+- Carte à télécharger 
 
--Agenda des sorties
+- Agenda des sorties
 
--Formulaire d'inscription aux sorties
+- Formulaire d'inscription aux sorties
 
--Météo
+- Météo
 
--Favoris
+- Favoris
 
--Contact
+- Contact
 
 **Exclu:**
 
--But non lucratif donc pas d'abonnement payant 
+- But non lucratif donc pas d'abonnement payant 
 
 **5. Contraintes : délais, technique, accessibilité, RGPD, éco-conception**
 
@@ -83,29 +83,46 @@ Délais: 10 semaines
 
 **6. Risques et parades**
 
+- Nombre limité d'inscriptions aux sorties de groupe : <br/>
+    Puisque nous avons deux voies par lesquelles s'inscrire (téléphone et via le site) nous souhaitons mutualiser les deux avec un questionnaire rapide à remplir pendant les inscriptions par téléphone. ceci nous permet de mettre à jour, en temps réel le nombre de places restantes à chaque sortie
+
+- Modification de la praticabilité des sentiers par un tiers : <br/>
+    Nous allons créer une plateforme accessible uniquement par les bénévoles pour autoriser les modifications
+
+- La difficulté subjective des sentiers : <br/>
+    Ce paramètre en particulier est sujet à des évolutions, il est donc également modifiable par le biais de la plateforme précédente
+
 **7. Organisation de l'équipe et planning des jalons**
 
 | **Membres**   | **Rôle**          | **Tâches**                      |   
 | :------------ |:-----------------:| -------------------------------:|
-| EMIDI Noé     | Référent qualité  |  Lot B et Favoris               |  
+| EMIDI Noé     | Référent qualité  | Lot B et Favoris                |  
 | DALLEAU Lucas | Référent livraison| Lot A et sorties et inscription |  
-| BEGUE Mathilde|  Scrum Master     | Lot C et contact                |  
+| BEGUE Mathilde| Scrum Master      | Lot C et contact                |  
 
--J1 Cadrage: 1 semaine
+*Outil :*
+- Visual Studio Code
+- GitHub
 
--J2 Revue de design: 1 semaine
+*Point journalier :* 
+- 8h tous les matins sur les tâches réalisées la veille, les blocages possibles et le travail qui sera réalisé aujourd'hui
 
--J3 Site statique v0.1: 1,5 semaine
+*Jalons :*
+- J1 Cadrage: 1 semaine
 
--J4 Mise en ligne: 1 semaine
+- J2 Revue de design: 1 semaine
 
--J5 v0.2 interactive: 2 semaines
+- J3 Site statique v0.1: 1,5 semaine
 
--J6 v0.3 données: 1 semaine
+- J4 Mise en ligne: 1 semaine
 
--J7 v0.4 application: 1 semaine
+- J5 v0.2 interactive: 2 semaines
 
--J8 Recette v1.0: 1,5 semaine
+- J6 v0.3 données: 1 semaine
+
+- J7 v0.4 application: 1 semaine
+
+- J8 Recette v1.0: 1,5 semaine
 
 **8. Estimation de charge (en jours) par lot**
 
