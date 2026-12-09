@@ -81,7 +81,7 @@ Maquette liée :
 Assigné à : DALLEAU Lucas
 
 
-**LOT B ET favoris**
+**LOT B ET FAVORIS**
 
 
 **Titre :** Avoir une liste des sentier.
