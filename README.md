@@ -9,11 +9,7 @@ Je suis responsable de la liste des sentier, des favoris, des filtres, et de la 
     
 **Bonjour, je suis Lucas DALLEAU**
 
-En apprentissage pour devenir développeur.
-
-- Développeur en Herbes
-- Expériences : Dessin/animation 2D/3D
-- Me contacter : luca.dalleau@afpar.com
+En apprentissage pour devenir Développeur Web et Web Mobile avec de l'expérience en animation 2D/3D, Je suis responsable de l’Accueil, l'en-tête, le pied de page, de la navigation, sorties et inscriptions.
 
 
 **Bonjour, je suis BEGUE Mathilde.**
