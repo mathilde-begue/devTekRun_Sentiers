@@ -7,7 +7,7 @@ En tant que randonneur, je souhaite accéder aux sentier afin de choisir un sent
 
 **Critères d'acceptation**
 
-Étant donné que je suis sur la page d'acceuil , quand je clique sur l'onglet "sentiers"en haut du site, alors je peux vois tout les sentiers et les filtres pour choisir un sentier à proximité.
+Étant donné que je suis sur la page d’accueil , quand je clique sur l'onglet "sentiers"en haut du site, alors je peux vois tout les sentiers et les filtres pour choisir un sentier à proximité.
 
 Cas erreur : superposition des éléments qui empêche de naviguer convenablement sur le site.
 
@@ -28,7 +28,7 @@ En tant que bénévoles, je souhaite publier des actualités afin d'informer les
 
 **Critères d'acceptation**
 
-Étant donné que je suis sur la page d'acceuil , quand je clique sur "ajouter une publication", alors j'ai la possibilité de publier.
+Étant donné que je suis sur la page d’accueil , quand je clique sur "ajouter une publication", alors j'ai la possibilité de publier.
 
 Cas erreur : superposition des éléments qui empêche de naviguer convenablement sur le site.
 
@@ -48,7 +48,7 @@ En tant que randonneur, je souhaite contacter les bénévoles afin d'adhérer à
 
 **Critères d'acceptation**
 
-Étant donné que je suis sur la page d'acceuil , quand je descends tout en bas, alors j'ai la possibilité de contacter quelqu'un du site dans la rubrique contact.
+Étant donné que je suis sur la page d’accueil , quand je descends tout en bas, alors j'ai la possibilité de contacter quelqu'un du site dans la rubrique contact.
 
 Cas erreur: la rubrique ne mène rien.
 
@@ -68,7 +68,7 @@ En tant que randonneur, je souhaite m'inscrire à une sortie afin de faire une r
 
 **Critères d'acceptation**
 
-Étant donné que je suis sur la page d'acceuil , quand je suis en haut du site, alors j'ai la possibilité de m'inscrire à une sortie en allant dans la rubrique "Inscription".
+Étant donné que je suis sur la page d’accueil , quand je suis en haut du site, alors j'ai la possibilité de m'inscrire à une sortie en allant dans la rubrique "Inscription".
 
 Cas erreur : superposition des éléments qui empêche de naviguer convenablement sur le site.
 
@@ -90,7 +90,7 @@ En tant que randonneurs, je souhaite avoir des informations sur la difficulté d
 
 **Critères d'acceptation**
 
-Étant donné que je suis sur la liste des sentiers, alors je peux en choisir un et avoir ces informations.
+Étant donné que je cherche une information sur un sentier, quand je suis sur la liste des sentiers, alors je peux avoir ces informations.
 
 Cas limite : Il n'y a pas tous les sentiers de l'île.
 
@@ -109,7 +109,7 @@ En tant que bénévole, je souhaite ajouter des photos des randonnées de groupe
 
 **Critères d'acceptation**
 
-Étant donné que Je suis dans galerie, alors je peux y télécharger mes photos.
+Étant donné que je veux partager les photos, quand je suis dans galerie, alors je peux y télécharger mes photos.
 
 Cas erreur :  Les photos sont trop lourde.
 
@@ -127,7 +127,7 @@ En tant que randonneur, je souhaite voir le trajet pour pouvoir suivre le bon ch
 
 **Critères d'acceptation**
 
-Étant donné que je suis sur la page du sentier qui m'intéresse, alors une carte s'affiche en bas de la page avec la certe de celle-ci.
+Étant donné que cherche le trajet de la randonnée, quand je suis sur la page du sentier qui m'intéresse, alors une carte s'affiche en bas de la page avec la certes de celle-ci.
 
 Cas limite : La personne n'a pas accès à une connexion internet.
 
@@ -146,7 +146,7 @@ En tant que randonneur, je souhaite connaître la météo du jour dan sla ville 
 
 **Critères d'acceptation**
 
-Étant donné que je suis sur la page du sentier, alors j'ai accès à la météo de sa ville.
+Étant donné que j'ai besoin de connaître la météo, quand je suis sur la page du sentier, alors j'ai accès à la météo de sa ville.
 
 Cas erreur : L'API n'est pas bien mis à jours.
 
@@ -165,7 +165,7 @@ En tant que bénévole, je souhaite que les randonneurs puissent nous appeler po
 
 **Critères d'acceptation**
 
-Étant donné que je suis sur la page de contact, alors je peux envoyer un message à l'association via le site ou retrouver leur numéro de téléphone.
+Étant donné qu'un randonneur veut nous contacté, quand il est sur la page de contact, alors il peut nous envoyer un message via le site ou retrouver notre numéro de téléphone.
 
 Estimation :    2
 
