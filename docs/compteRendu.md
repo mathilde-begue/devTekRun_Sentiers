@@ -4,14 +4,14 @@ Objet de la réunion : Première réunion avec la cliente afin de définir les b
 
 ## D'après la cliente
 
-- Elle souhaite avoir une remontée toute les semaines
+- Elle souhaite avoir une remontée toute les semaines.
 - Notre but est de cibler tout le monde mais surtout les personnes qui ont un âge avancé.
 - Nous devons fidéliser les adhérent déjà inscrits mais aussi en attirer de nouveaux.
-- La cliente aimerais que nous nous servions de son logo actuel, cependant nous devons retravailler le graphisqme.
+- La cliente aimerais que nous nous servions de son logo actuel, cependant nous devons retravailler le graphisme.
 - L'inscription peut toujours se faire par téléphone.
-- Seulement douzes personnes maximum peuvent être inscrits à une randonnée.
-- Les membres de l'association doivent avoir accés à la création de publication sur le site.
-- Nous devons partir de zéro car nous n'avons pas d'existant
+- Seulement douze personnes maximum peuvent être inscrits à une randonnée.
+- Les membres de l'association doivent avoir accès à la création de publication sur le site.
+- Nous devons partir de zéro car nous n'avons pas d'existant.
 
 ## Décisions prises
 
@@ -54,7 +54,7 @@ Décisions prises:
 
 -pas d'abonnement payant
 
--Rendre téléchargable une carte de randonnée
+-Rendre téléchargeable une carte de randonnée
 
 Questions restées ouvertes — qui répond, pour quand:
 -Le nombre de personnes qui peuvent modifier l'actualité du site
@@ -69,13 +69,13 @@ Objet de la réunion : Définition des besoins du projet
 1. Ce que le client a dit (faits, pas d'interprétation)
 
     Communication : 
-        - La prise de contact n'est pas sûre, mais essaie une fois par semaine par l'intermédaire du formateur
+    - La prise de contact n'est pas sûre, mais essaie une fois par semaine par l’intermédiaire du formateur
         - Le budget n'est pas encore discuté sans date de retour prévue
     
     But du produit :
-        - Création d'une plateforme permetant aux usagers de trouver un sentier de randonnée en 2 minutes
+        - Création d'une plateforme permettant aux usagers de trouver un sentier de randonnée en 2 minutes
         - Partager des actualités et des informations sur différents sentiers
-        - Le site a pour but d'attirer et fideliser les usagers
+        - Le site a pour but d'attirer et fidéliser les usagers
 
     Financement :
         - Le produit est à but non lucratif (proposition d'aide à la recherche de financement du projet par un ESN)
@@ -98,7 +98,7 @@ Objet de la réunion : Définition des besoins du projet
         - Garder l'ancien logo
         - Garder l'inscription par téléphone
         - Crée une plateforme qui permet à la cliente et les bénévoles de mettre a jours les actualité pour les sentiers
-        - Fonctionnalité qui permet de telecharger des cartes des sentier pour les voir hors ligne est envisagé
+        - Fonctionnalité qui permet de télécharger des cartes des sentier pour les voir hors ligne est envisagé
 
 
 
@@ -108,13 +108,13 @@ Objet de la réunion : Définition des besoins du projet
         - Le rendez-vous une fois par semaine n'est pas encore fixé dans le marbres, avec des retour plus concret la semaine prochaine
 
     Financement : 
-        - Le budget est encore inconnu, une réponse du tresorier est attendu dans un delai non specifier
+        - Le budget est encore inconnu, une réponse du trésorier est attendu dans un délai non specifier
 
 
 4. Prochaine étape et date
 
     Documentation:
-        - Réalisation des note de cadrage afin d'aiguillet notre travail sur les prochains jours
+        - Réalisation des note de cadrage afin d’aiguiller notre travail sur les prochains jours
     
 
 
