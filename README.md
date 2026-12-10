@@ -14,4 +14,4 @@ En apprentissage pour devenir Développeur Web et Web Mobile avec de l'expérien
 
 **Bonjour, je suis BEGUE Mathilde.**
 
-Développeuse avec bac +2 actuellement en formation de développement à l'afapar Réunion. Je suis responsable de la fiche des sentiers,  de la galerie, de la carte, de la météo ainsi que la page contact.
+Future développeuse avec bac +2, actuellement en formation de développement à l'afapar Réunion. Je suis responsable de la fiche des sentiers,  de la galerie, de la carte, de la météo ainsi que la page contact.
